@@ -5,7 +5,7 @@ import java.util.regex.Pattern;
 public class Application {
 	private static final Scanner SCANNER = new Scanner(System.in);
 	private static final String[] OPERATION_NAMES = new String[]
-			{ "Добавить контакт", "Посмотреть контакты", "Найти контакт", "Удалить контакт", "Выйти" };
+			{"Добавить контакт", "Посмотреть контакты", "Найти контакт", "Удалить контакт", "Выйти"};
 	
 	private static final String SELECT_OPERATION = "\nВыберите номер операции:\n";
 	private static final String SELECTED_OPERATION = "Вы выбрали операцию: '%s'%n%n";
@@ -118,7 +118,6 @@ public class Application {
 	
 	/**
 	 * Вывести список контактов
-	 *
 	 */
 	private static void viewContacts() {
 		int contactsCount = getArraySize();
@@ -174,7 +173,7 @@ public class Application {
 	 */
 	private static String[] deleteElement(String[] array, int index) {
 		String[] temp = new String[10];
-		System.arraycopy(array,0,temp,0,index);
+		System.arraycopy(array, 0, temp, 0, index);
 		System.arraycopy(array, index + 1, temp, index, array.length - index - 1);
 		
 		return temp;
